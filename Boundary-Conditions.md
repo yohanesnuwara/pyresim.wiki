@@ -1,0 +1,1 @@
+There are 4 types of boundary conditions.
